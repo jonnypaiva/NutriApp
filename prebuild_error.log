@@ -1,0 +1,13 @@
+! No git repo found in current directory
+ÔÇ║ Use git to track file changes before running commands that modify project files.
+Git status is dirty but the command will continue because the terminal is not interactive.
+- Clearing android
+ÔêÜ Cleared android code
+- Creating native directory (./android)
+ÔêÜ Created native directory
+- Updating package.json
+ÔêÜ Updated package.json | no changes
+- Running prebuild
+┬╗ android: userInterfaceStyle: Install expo-system-ui in your project to enable this feature.
+- Running prebuild
+ÔêÜ Finished prebuild

@@ -1,0 +1,34 @@
+ ┬╗   ModuleLoadError: [MODULE_NOT_FOUND] require failed to load 
+ ┬╗   C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_modules\
+ ┬╗   eas-cli\build\commands\build\index.js: Cannot find module 
+ ┬╗   '@hapi/hoek/lib/assert'
+ ┬╗   Require stack:
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@hapi\topo\lib\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@expo\eas-build-job\node_modules\joi\lib\types\keys.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@expo\eas-build-job\node_modules\joi\lib\types\function.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@expo\eas-build-job\node_modules\joi\lib\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@expo\eas-build-job\dist\android.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@expo\eas-build-job\dist\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\eas-cli\build\commands\build\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\module-loader.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\config\plugin.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\config\config.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\config\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\command.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\@oclif\core\lib\index.js
+ ┬╗   - C:\Users\jonny\AppData\Local\npm-cache\_npx\e25a38a8cc65d08e\node_module
+ ┬╗   s\eas-cli\bin\run
+ ┬╗   Code: MODULE_NOT_FOUND
